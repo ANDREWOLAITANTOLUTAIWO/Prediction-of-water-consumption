@@ -1,0 +1,1 @@
+The aim of this study is to examine and compare performances of machine learning models for predicting volume of water consumed by poor urban households. This study is necessary to provide solution to the problem of access to safe water within poor urban areas in low-income countries. 
